@@ -1,0 +1,423 @@
+/* Pakistan Independence Day Website Styles */
+
+:root {
+    --pakistan-green: #00422a;
+    --pakistan-green-light: #006838;
+    --pakistan-green-dark: #002d1c;
+    --pakistan-gold: #ffd700;
+    --pakistan-white: #ffffff;
+    --text-dark: #1a1a1a;
+    --text-muted: #6c757d;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    padding-top: 76px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+}
+
+.text-green {
+    color: var(--pakistan-green) !important;
+}
+
+.text-gold {
+    color: var(--pakistan-gold) !important;
+}
+
+.bg-green {
+    background-color: var(--pakistan-green) !important;
+}
+
+.bg-gold {
+    background-color: var(--pakistan-gold) !important;
+}
+
+/* Navigation */
+.pakistan-nav {
+    background: linear-gradient(135deg, var(--pakistan-green) 0%, var(--pakistan-green-light) 100%);
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: var(--pakistan-white) !important;
+}
+
+.nav-link {
+    color: var(--pakistan-white) !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--pakistan-gold) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--pakistan-gold);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(135deg, var(--pakistan-green) 0%, var(--pakistan-green-light) 100%);
+    background-image: url("./imag/map-pakistan-gold-glitter-map-dark-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: overlay;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 66, 42, 0.7);
+}
+
+/* Buttons */
+.btn-gold {
+    background-color: var(--pakistan-gold);
+    border-color: var(--pakistan-gold);
+    color: var(--pakistan-green);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: #e6c200;
+    border-color: #e6c200;
+    color: var(--pakistan-green);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.btn-outline-light {
+    border-width: 2px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    background-color: var(--pakistan-white);
+    color: var(--pakistan-green);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+/* Image Slider */
+.slider-img {
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.carousel {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.carousel-indicators button {
+    background-color: var(--pakistan-gold);
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-title {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+#one{
+    background-image: url(./imag/histroy.jpg);
+    background-size: cover;
+    height: 600px;
+    color:rgba(0, 66, 42);
+
+}
+
+.badge {
+    font-size: 0.75rem;
+    padding: 0.5em 0.75em;
+}
+
+/* Feature Icons */
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.feature-icon:hover {
+    transform: scale(1.1);
+    box-shadow: var(--shadow);
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, var(--pakistan-green-dark) 0%, var(--pakistan-green) 100%);
+}
+
+footer h5, footer h6 {
+    color: var(--pakistan-gold);
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: var(--pakistan-gold) !important;
+    text-decoration: underline !important;
+}
+
+/* Page Specific Styles */
+.page-header {
+    background: linear-gradient(135deg, var(--pakistan-green) 0%, var(--pakistan-green-light) 100%);
+    color: var(--pakistan-white);
+    padding: 100px 0 60px;
+    text-align: center;
+}
+
+.section-divider {
+    height: 4px;
+    background: linear-gradient(90deg, var(--pakistan-green) 0%, var(--pakistan-gold) 50%, var(--pakistan-green) 100%);
+    border: none;
+    margin: 3rem 0;
+}
+
+/* Timeline Styles */
+.timeline {
+    position: relative;
+    padding: 20px 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--pakistan-green);
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin: 40px 0;
+}
+
+.timeline-content {
+    background: var(--pakistan-white);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    position: relative;
+}
+
+.timeline-year {
+    background: var(--pakistan-green);
+    color: var(--pakistan-white);
+    padding: 10px 20px;
+    border-radius: 25px;
+    display: inline-block;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Province Cards */
+.province-card {
+    background: linear-gradient(135deg, var(--pakistan-white) 0%, #f8f9fa 100%);
+    border-left: 5px solid var(--pakistan-green);
+    transition: all 0.3s ease;
+}
+
+.province-card:hover {
+    border-left-color: var(--pakistan-gold);
+    box-shadow: var(--shadow-lg);
+    transform: translateX(5px);
+}
+
+/* University Cards */
+.university-card {
+    background: var(--pakistan-white);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.university-card:hover {
+    box-shadow: 0 15px 35px rgba(0, 66, 42, 0.1);
+    transform: translateY(-8px);
+}
+
+.university-rank {
+    background: var(--pakistan-gold);
+    color: var(--pakistan-green);
+    font-weight: bold;
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* Tourism Cards */
+.destination-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    height: 300px;
+}
+
+.destination-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.8) 100%);
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    color: var(--pakistan-white);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover img {
+    transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .display-1 {
+        font-size: 3rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .display-5 {
+        font-size: 1.8rem;
+    }
+    
+    .hero-section {
+        height: 80vh;
+    }
+    
+    .slider-img {
+        height: 250px;
+    }
+    
+    .timeline::before {
+        left: 20px;
+    }
+    
+    .timeline-content {
+        margin-left: 50px;
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Loading Animation */
+.fade-in {
+    animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Utility Classes */
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.bg-pattern {
+    background-image: 
+        radial-gradient(circle at 25% 25%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(0, 66, 42, 0.1) 0%, transparent 50%);
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.border-gold {
+    border-color: var(--pakistan-gold) !important;
+}
+
+.shadow-green {
+    box-shadow: 0 10px 25px rgba(0, 66, 42, 0.15);
+}
